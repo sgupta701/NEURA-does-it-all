@@ -24,7 +24,7 @@ Watch NEURA in action:
 
 [LinkedIn demo post](https://www.linkedin.com/posts/saumya-gupta-4385452a4_mistral-ollama-nlp-activity-7343154960869597184-sIhC?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEloJCwBPPaMNpyq0mm_XSFMSNrM7BK6LVE)
 
-[Google Drive video folder](https://drive.google.com/drive/folders/1d1oTiIeGz5GZqv11FlBCh29YdWcQGSQO?usp=drive_link)
+[Youtube](https://youtu.be/SVsy8J39aFw?si=Jru1OxfZ8QxDZMTI)
 
 ---
 
