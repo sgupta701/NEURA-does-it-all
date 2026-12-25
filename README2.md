@@ -1,1 +1,0 @@
-[![Architecture diagram of sgupta701/neura-does-it-all](https://gitdiagram.com/sgupta701/neura-does-it-all/diagram.png)](https://gitdiagram.com/sgupta701/neura-does-it-all?utm_source=readme&utm_medium=picture)
